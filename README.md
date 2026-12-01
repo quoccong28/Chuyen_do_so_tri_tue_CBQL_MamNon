@@ -8,6 +8,7 @@ Website tra cứu văn bản và hướng dẫn thực hành chuyển đổi s�
 | Triển khai | Lộ trình 90 ngày và gợi ý quản lý hồ sơ, dữ liệu, hình ảnh trẻ. |
 | Biểu mẫu | Kế hoạch mẫu, bảng theo dõi tiến độ và phiếu rà soát dữ liệu ở định dạng Word (.docx). |
 | Họp trực tuyến | Mở Google Meet để tạo cuộc họp hoặc tham gia bằng mã hay đường dẫn. |
+| Báo cáo sức khỏe | Lối vào báo cáo hằng ngày trong Google Sheets với quyền truy cập nội bộ. |
 
 ## Xem trên máy
 
