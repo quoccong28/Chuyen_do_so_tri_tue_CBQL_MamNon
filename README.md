@@ -26,3 +26,7 @@ Giải nén toàn bộ gói vào cùng một thư mục rồi mở `index.html` 
 Sửa danh mục trong `documents.js` và kiểm tra lại bộ lọc. Ghi đúng cơ quan ban hành, số hiệu, ngày ký và URL. Đối chiếu bản gốc, tình trạng hiệu lực, văn bản sửa đổi và phạm vi áp dụng trước khi đưa vào kế hoạch của trường.
 
 Kho công khai chỉ chứa mã nguồn, tài liệu công khai và biểu mẫu trống. Hồ sơ thật của trẻ, gia đình và giáo viên được quản lý trên hệ thống nội bộ đã được trường phê duyệt.
+
+## Cập nhật thực đơn bán trú
+
+Trong `menu-data.js`, điền thực đơn đã duyệt vào `publishedMenus` theo khóa ngày `YYYY-MM-DD`. Mỗi ngày là một danh sách cặp tên bữa và tên món. Dùng danh sách rỗng cho ngày nghỉ. Ngày đã nhập sẽ thay thế dữ liệu minh họa của ngày đó. Đặt `sampleMenus = {}` trong khai báo hiện có để tắt minh họa trên cả website.

@@ -9,13 +9,15 @@
 <script src="documents.js" defer></script>
 <script src="app.js" defer></script>
 <script src="meet.js" defer></script>
+<script src="menu-data.js" defer></script>
+<script src="menu.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Đến nội dung chính</a>
 <header class="site-header">
  <div class="wrap header-inner">
   <a class="brand" href="#main"><span class="brand-icon" aria-hidden="true">✦</span><span>Mầm non số<small>HÀ NỘI</small></span></a>
-  <nav aria-label="Điều hướng chính"><a href="#van-ban">Văn bản</a><a href="#trien-khai">Triển khai</a><a href="#bieu-mau">Biểu mẫu</a><a href="#hop-truc-tuyen">Họp trực tuyến</a></nav>
+  <nav aria-label="Điều hướng chính"><a href="#van-ban">Văn bản</a><a href="#trien-khai">Triển khai</a><a href="#bieu-mau">Biểu mẫu</a><a href="#hop-truc-tuyen">Họp trực tuyến</a><a href="#thuc-don">Thực đơn</a></nav>
  </div>
 </header>
 <main id="main">
@@ -91,6 +93,22 @@
      <noscript><a href="https://meet.google.com/">Mở Google Meet để nhập mã cuộc họp</a></noscript>
     </article>
    </div>
+  </section>
+  <section class="section" id="thuc-don">
+   <h2>Thực đơn bán trú</h2>
+   <p class="section-intro">Xem các bữa ăn theo ngày, tuần hoặc tháng. Các mục ghi “Thực đơn mẫu” là dữ liệu minh họa.</p>
+   <div id="menu-controls" class="filters menu-controls" hidden>
+    <label>Chế độ xem<select id="menu-view"><option value="day">Theo ngày</option><option value="week">Theo tuần</option><option value="month">Theo tháng</option></select></label>
+    <label>Chọn ngày<input type="date" id="menu-date" required></label>
+    <div class="menu-nav" aria-label="Điều hướng thực đơn">
+     <button id="menu-prev" class="button reset" type="button">Trước</button>
+     <button id="menu-today" class="button reset" type="button">Hôm nay</button>
+     <button id="menu-next" class="button reset" type="button">Sau</button>
+    </div>
+   </div>
+   <p id="menu-period" class="count" role="status"></p>
+   <div id="menu-results" class="menu-results"></div>
+   <noscript>Hãy bật JavaScript để xem thực đơn.</noscript>
   </section>
  </div>
 </main>
