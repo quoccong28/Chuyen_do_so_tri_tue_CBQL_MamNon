@@ -1,0 +1,26 @@
+KẾ HOẠCH CHUYỂN ĐỔI SỐ TRƯỜNG MẦM NON — MẪU THAM KHẢO
+
+1. Thông tin
+Trường: ........................................
+Thời gian: .....................................
+Người phê duyệt: ...............................
+
+2. Căn cứ và hiện trạng
+Ghi văn bản chỉ đạo áp dụng trực tiếp, số hiệu, ngày ban hành và nhiệm vụ được giao.
+Mô tả phần mềm, thiết bị, hồ sơ, điểm nghẽn và số liệu đầu kỳ.
+
+3. Mục tiêu và cách đo
+Ví dụ: nâng tỷ lệ hồ sơ mẫu kiểm tra có đủ trường bắt buộc.
+Cách đo: số hồ sơ mẫu đạt / tổng số hồ sơ mẫu được kiểm tra.
+Mức đầu kỳ: .......... Mục tiêu của trường: .......... Hạn: ..........
+
+4. Danh mục công việc
+Công việc | Người chủ trì | Người phối hợp | Hạn | Nguồn lực | Minh chứng
+Rà soát dữ liệu | ... | ... | ... | ... | ...
+Thí điểm quy trình hồ sơ | ... | ... | ... | ... | ...
+Bồi dưỡng giáo viên | ... | ... | ... | ... | ...
+Đánh giá và điều chỉnh | ... | ... | ... | ... | ...
+
+5. Quản lý và đánh giá
+Xác định kênh lưu hồ sơ nội bộ, quyền truy cập, lịch sao lưu và người xử lý sự cố.
+Ghi ngày họp rà soát; đối chiếu chỉ số cuối kỳ với số liệu đầu kỳ.

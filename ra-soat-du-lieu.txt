@@ -1,0 +1,17 @@
+PHIẾU RÀ SOÁT DỮ LIỆU — DÙNG NỘI BỘ
+
+Tổ/nhóm: .................. Ngày: .................. Người rà soát: ..................
+Đánh dấu: Đạt / Cần xử lý / Không áp dụng. Ghi người phụ trách, hạn và minh chứng.
+
+[ ] Có danh mục hệ thống, nhóm dữ liệu, mục đích và người quản lý.
+[ ] Quyền xem, sửa và xuất dữ liệu phù hợp với nhiệm vụ được giao.
+[ ] Có quy trình thu hồi tài khoản khi nhân sự thay đổi nhiệm vụ hoặc nghỉ việc.
+[ ] Mục đích, căn cứ xử lý và việc sử dụng hình ảnh trẻ được đối chiếu với quy định áp dụng.
+[ ] Hồ sơ thật được lưu trong hệ thống nhà trường phê duyệt.
+[ ] Tài liệu minh họa công khai sử dụng dữ liệu giả lập.
+[ ] Có lịch sao lưu và đã kiểm tra khả năng phục hồi dữ liệu mẫu.
+[ ] Có đầu mối tiếp nhận, ghi nhận và xử lý sự cố.
+
+Việc cần xử lý: ................................................................
+Phụ trách / Hạn xử lý: ..........................................................
+Kết quả kiểm tra lại: ...........................................................

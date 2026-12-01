@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Tra cứu văn bản và triển khai chuyển đổi số tại các trường mầm non Hà Nội.">
+<title>Mầm non số | Hà Nội</title>
+<link rel="stylesheet" href="style.css">
+<script src="documents.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header class="site-header">
+ <div class="wrap header-inner">
+  <a class="brand" href="#main"><span class="brand-icon" aria-hidden="true">✦</span><span>Mầm non số<small>HÀ NỘI</small></span></a>
+  <nav aria-label="Điều hướng chính"><a href="#van-ban">Văn bản</a><a href="#trien-khai">Triển khai</a><a href="#bieu-mau">Biểu mẫu</a></nav>
+ </div>
+</header>
+<main id="main">
+ <section class="hero">
+  <div class="wrap hero-inner">
+   <div>
+    <p class="eyebrow">DÀNH CHO CÁC TRƯỜNG MẦM NON TẠI HÀ NỘI</p>
+    <h1>Chuyển đổi số<br>trong <em>giáo dục mầm non</em></h1>
+    <p class="intro">Tra cứu văn bản từ nguồn chính thức, lập kế hoạch cho nhà trường và quản lý hồ sơ số theo từng bước.</p>
+    <div class="actions"><a class="button primary" href="#van-ban">Tra cứu văn bản</a><a class="button secondary" href="#trien-khai">Xem lộ trình</a></div>
+   </div>
+   <aside class="quick" aria-label="Lối tắt theo cơ quan">
+    <h2>Tra cứu theo cơ quan</h2>
+    <a href="#van-ban" data-agency="hanoi"><span class="mark mint" aria-hidden="true">HN</span><span>UBND Thành phố Hà Nội<small>Chiến lược và kế hoạch địa phương</small></span></a>
+    <a href="#van-ban" data-agency="bo"><span class="mark lilac" aria-hidden="true">Bộ</span><span>Bộ Giáo dục và Đào tạo<small>Thông tư và hướng dẫn ngành</small></span></a>
+    <a href="#van-ban" data-agency="tw"><span class="mark gold" aria-hidden="true">TW</span><span>Văn bản cấp trung ương<small>Luật, nghị định và quyết định</small></span></a>
+   </aside>
+  </div>
+ </section>
+ <div class="wrap">
+  <section class="section" id="van-ban">
+   <p class="eyebrow">THƯ VIỆN</p>
+   <h2>Tra cứu văn bản</h2>
+   <p class="section-intro">Tìm theo số hiệu, tên văn bản hoặc từ khóa. Mỗi mục có đường dẫn đến nguồn công bố để đối chiếu nội dung và phạm vi áp dụng.</p>
+   <form id="filters" class="filters" role="search">
+    <label>Từ khóa<input type="search" id="query" placeholder="Ví dụ 42/2021 hoặc cơ sở dữ liệu"></label>
+    <label>Cơ quan<select id="agency"><option value="">Tất cả cơ quan</option><option value="hanoi">UBND Thành phố Hà Nội</option><option value="bo">Bộ Giáo dục và Đào tạo</option><option value="tw">Cấp trung ương</option></select></label>
+    <label>Loại văn bản<select id="kind"><option value="">Tất cả loại văn bản</option><option>Luật</option><option>Nghị định</option><option>Thông tư</option><option>Quyết định</option><option>Kế hoạch</option><option>Công văn</option></select></label>
+    <button class="button reset" type="reset">Xóa bộ lọc</button>
+   </form>
+   <p id="results-count" class="count" role="status"></p>
+   <div id="results" class="cards"></div>
+   <noscript>Hãy bật JavaScript để dùng bộ lọc văn bản.</noscript>
+  </section>
+  <section class="section" id="trien-khai">
+   <p class="eyebrow">HƯỚNG DẪN NHÀ TRƯỜNG</p>
+   <h2>Lộ trình triển khai 90 ngày</h2>
+   <p class="section-intro">Lộ trình mẫu để hiệu trưởng điều chỉnh theo nguồn lực và hướng dẫn của cơ quan quản lý trực tiếp.</p>
+   <div class="cards">
+    <article class="card step"><span class="phase">Ngày 1–30</span><h3>Khảo sát và phân công</h3><p>Hiệu trưởng phân công người phụ trách dữ liệu, học liệu số và hỗ trợ phụ huynh. Tổ công tác kiểm kê phần mềm, tài khoản, thiết bị và hồ sơ đang sử dụng.</p><p class="output"><strong>Kết quả</strong> · Bảng hiện trạng và danh mục việc ưu tiên.</p></article>
+    <article class="card step"><span class="phase">Ngày 31–60</span><h3>Thí điểm ở một nhóm lớp</h3><p>Văn thư và giáo viên thống nhất cách cập nhật hồ sơ, kiểm tra sai lệch và phân quyền. Thử một mẫu thông báo cho phụ huynh và một hoạt động chơi dùng học liệu số hỗ trợ giáo viên.</p><p class="output"><strong>Kết quả</strong> · Quy trình thí điểm và nhật ký vướng mắc.</p></article>
+    <article class="card step"><span class="phase">Ngày 61–90</span><h3>Đánh giá và mở rộng</h3><p>Đối chiếu hồ sơ với nguồn gốc, kiểm tra khả năng khôi phục dữ liệu và lấy ý kiến phụ huynh. Chốt quy trình, lịch kiểm tra và người chịu trách nhiệm.</p><p class="output"><strong>Kết quả</strong> · Báo cáo thí điểm và kế hoạch nhân rộng.</p></article>
+   </div>
+   <aside class="note"><strong>Hồ sơ và hình ảnh trẻ em</strong><p>Dùng dữ liệu giả lập khi tập huấn hoặc minh họa. Lưu hồ sơ thật trên hệ thống được nhà trường phê duyệt, giới hạn quyền theo nhiệm vụ và đối chiếu Luật 91/2025/QH15 cùng Nghị định 356/2025/NĐ-CP trước khi sử dụng hình ảnh hoặc chia sẻ dữ liệu cá nhân của trẻ.</p></aside>
+  </section>
+  <section class="section" id="bieu-mau">
+   <p class="eyebrow">TÀI LIỆU THỰC HÀNH</p>
+   <h2>Biểu mẫu tải về</h2>
+   <p class="section-intro">Mẫu tham khảo để trường điều chỉnh và sử dụng nội bộ.</p>
+   <div class="cards">
+    <article class="card"><h3>Kế hoạch chuyển đổi số</h3><p>Mục tiêu, đầu việc, người phụ trách, chỉ số và minh chứng.</p><a href="ke-hoach-mau.txt" download>Tải mẫu kế hoạch</a></article>
+    <article class="card"><h3>Bảng theo dõi 90 ngày</h3><p>Mở bằng Excel hoặc Google Sheets để theo dõi tiến độ và vướng mắc.</p><a href="theo-doi-90-ngay.csv" download>Tải bảng theo dõi</a></article>
+    <article class="card"><h3>Phiếu rà soát dữ liệu</h3><p>Kiểm tra quyền truy cập, hình ảnh, sao lưu và thu hồi tài khoản.</p><a href="ra-soat-du-lieu.txt" download>Tải phiếu rà soát</a></article>
+   </div>
+  </section>
+ </div>
+</main>
+<footer><div class="wrap footer-inner"><span><strong>Mầm non số</strong> · Tài nguyên tham khảo cho nhà trường</span><a href="https://github.com/quoccong28">GitHub / quoccong28</a></div></footer>
+</body>
+</html>
