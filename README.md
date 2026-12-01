@@ -1,0 +1,27 @@
+# Mầm non số · Hà Nội
+
+Website tra cứu văn bản và hướng dẫn thực hành chuyển đổi số cho các trường mầm non tại Hà Nội. Danh mục tuyển chọn được đối chiếu nguồn công bố ngày 01/12/2026.
+
+| Mục | Nội dung |
+| --- | --- |
+| Tra cứu văn bản | Tìm theo số hiệu và từ khóa có hoặc không dấu. Lọc theo cơ quan và loại văn bản. |
+| Triển khai | Lộ trình 90 ngày và gợi ý quản lý hồ sơ, dữ liệu, hình ảnh trẻ. |
+| Biểu mẫu | Kế hoạch mẫu, bảng theo dõi tiến độ và phiếu rà soát dữ liệu. |
+
+## Xem trên máy
+
+Giải nén toàn bộ gói vào cùng một thư mục rồi mở `index.html` bằng trình duyệt.
+
+## Đăng trên GitHub Pages
+
+1. Đưa các tệp trong gói vào thư mục gốc của kho đích trên tài khoản `quoccong28`. Nếu kho đã có website, kiểm tra nhánh và thư mục sẽ dùng để tránh ghi đè trang hiện có.
+2. Trong kho, vào **Settings → Pages → Build and deployment**. Chọn **Deploy from a branch**, chọn nhánh chứa mã nguồn (ví dụ `main`) và chọn **/(root)**. Nhấn **Save**.
+3. Mở địa chỉ GitHub hiển thị trong **Settings → Pages** sau khi triển khai xong.
+
+[Hướng dẫn GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+
+## Cập nhật văn bản
+
+Sửa danh mục trong `documents.js` và kiểm tra lại bộ lọc. Ghi đúng cơ quan ban hành, số hiệu, ngày ký và URL. Đối chiếu bản gốc, tình trạng hiệu lực, văn bản sửa đổi và phạm vi áp dụng trước khi đưa vào kế hoạch của trường.
+
+Kho công khai chỉ chứa mã nguồn, tài liệu công khai và biểu mẫu trống. Hồ sơ thật của trẻ, gia đình và giáo viên được quản lý trên hệ thống nội bộ đã được trường phê duyệt.
