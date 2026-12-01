@@ -7,6 +7,7 @@ Website tra cứu văn bản và hướng dẫn thực hành chuyển đổi s�
 | Tra cứu văn bản | Tìm theo số hiệu và từ khóa có hoặc không dấu. Lọc theo cơ quan và loại văn bản. |
 | Triển khai | Lộ trình 90 ngày và gợi ý quản lý hồ sơ, dữ liệu, hình ảnh trẻ. |
 | Biểu mẫu | Kế hoạch mẫu, bảng theo dõi tiến độ và phiếu rà soát dữ liệu ở định dạng Word (.docx). |
+| Họp trực tuyến | Mở Google Meet để tạo cuộc họp hoặc tham gia bằng mã hay đường dẫn. |
 
 ## Xem trên máy
 

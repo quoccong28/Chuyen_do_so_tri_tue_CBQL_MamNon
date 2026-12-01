@@ -49,3 +49,10 @@ footer{background:white;color:var(--muted);margin-top:1.75rem}
 @media(max-width:900px){.filters,.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.hero-inner,.cards{grid-template-columns:1fr}}
 @media(max-width:420px){.filters{grid-template-columns:1fr}.wrap{width:calc(100% - 28px)}}
+
+.meet-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.meet-form{width:100%}
+.meet-form button{margin-top:.8rem}
+.meet-form .meet-message{color:#9b2424;font-size:.9rem}
+.meet-message:not(:empty){margin-top:.5rem}
+@media(max-width:650px){.meet-grid{grid-template-columns:1fr}}
