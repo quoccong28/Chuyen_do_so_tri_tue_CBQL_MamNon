@@ -31,3 +31,9 @@ Kho công khai chỉ chứa mã nguồn, tài liệu công khai và biểu mẫu
 ## Cập nhật thực đơn bán trú
 
 Trong `menu-data.js`, điền thực đơn đã duyệt vào `publishedMenus` theo khóa ngày `YYYY-MM-DD`. Mỗi ngày là một danh sách cặp tên bữa và tên món. Dùng danh sách rỗng cho ngày nghỉ. Ngày đã nhập sẽ thay thế dữ liệu minh họa của ngày đó. Đặt `sampleMenus = {}` trong khai báo hiện có để tắt minh họa trên cả website.
+
+## Quản trị danh mục KPI
+
+Trang công khai `kpi.html` hiển thị danh mục từ `kpi-data.json`. Để thêm, sửa hoặc xóa một tiêu chí, quản trị viên đăng nhập GitHub và mở [trình sửa danh mục](https://github.com/quoccong28/Chuyen_do_so_tri_tue_CBQL_MamNon/edit/main/kpi-data.json). Quyền công bố trên kho chính do chủ kho cấp trong **Settings → Collaborators** và chịu các quy tắc của nhánh `main`.
+
+Mỗi tiêu chí là một đối tượng JSON có sáu trường văn bản `id`, `role`, `job`, `quality`, `target`, `proof`. Thêm một đối tượng, sửa các trường tương ứng hoặc xóa cả đối tượng rồi kiểm tra dấu phẩy. Mã `id` phải duy nhất, kể cả khi khác chữ hoa và chữ thường. Lưu bằng **Commit changes** theo quy trình của kho và kiểm tra trang KPI sau khi GitHub Pages triển khai.
