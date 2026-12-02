@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Theo dõi xử lý KPI | Mầm non số</title>
+<link rel="stylesheet" href="style.css">
+<script src="kpi-theo-doi.js" defer></script>
+<style>
+.track-grid{display:flex;flex-wrap:wrap;align-items:end;gap:.75rem;margin:1rem 0}
+.track-grid label,.track-update label{display:grid;gap:.3rem}
+.track-grid input,.track-grid select,.track-update input,.track-update select{font:inherit;padding:.45rem;border:1px solid #637974;border-radius:6px;max-width:100%}
+.track-list{display:grid;gap:.8rem}.track-list summary{cursor:pointer;font-weight:700}
+.track-update{display:flex;flex-wrap:wrap;align-items:end;gap:.55rem;margin:.7rem 0}
+.track-late{color:#a12d20;font-weight:700}
+</style>
+</head>
+<body><main class="wrap"><section class="section">
+<p><a href="kpi.html">Quay về danh mục KPI</a></p>
+<h1>Theo dõi quá trình xử lý KPI</h1>
+<p>Ghi nhận tiến độ, lần gửi duyệt, yêu cầu bổ sung và kết quả chốt theo từng nhiệm vụ.</p>
+<p><strong>Sổ theo dõi trên trình duyệt này.</strong> Dùng mã nhân sự và mã hồ sơ nội bộ. Trạng thái do người dùng ghi nhận, lưu trên thiết bị và không đồng bộ với HanoiWork hay người dùng khác.</p>
+<details class="card" id="track-add">
+<summary>Ghi nhận nhiệm vụ được giao</summary>
+<form id="track-form" class="track-grid">
+<label>Mã KPI<select name="criterion" required disabled><option value="">Đang tải danh mục…</option></select></label>
+<label>Mã nhân sự<input name="person" maxlength="40" required></label>
+<label>Kỳ đánh giá<input name="period" type="month" required></label>
+<label>Hạn nộp<input name="due" type="date" required></label>
+<label>Mã giao việc<input name="assignment" maxlength="60" placeholder="Ví dụ GV-01-TUAN1" required></label>
+<button class="button primary" type="submit" disabled>Ghi nhận giao việc</button>
+</form></details>
+<div class="track-grid">
+<label>Kỳ đánh giá<input id="track-period" type="month"></label>
+<label>Trạng thái<select id="track-state"></select></label>
+<label>Tìm mã nhân sự hoặc nhiệm vụ<input id="track-search" type="search"></label>
+<button id="track-csv" class="button reset" type="button">Xuất lịch sử CSV</button>
+</div>
+<p id="track-message" role="status"></p>
+<p id="track-count" aria-live="polite"></p>
+<div id="track-list" class="track-list"></div>
+</section></main></body></html>
