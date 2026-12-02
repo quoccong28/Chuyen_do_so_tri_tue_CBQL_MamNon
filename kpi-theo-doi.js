@@ -201,16 +201,19 @@ $("track-excel").onclick = () => {
     message.textContent = "Không có nhiệm vụ phù hợp với bộ lọc để xuất Excel.";
     return;
   }
-  const rows = [["Kỳ", "Mã nhân sự", "Mã giao việc", "Mã KPI", "Đầu việc", "Hạn nộp",
-    "Trạng thái hiện tại", "Quá hạn", "Cập nhật lần cuối (Việt Nam)", "Ghi chú gần nhất"]];
-  for (const item of matches) {
+  const rows = [[], ["KPI CÁ NHÂN THEO THÁNG"], ["Dữ liệu theo bộ lọc; mã nhân sự và mã giao việc xem tại cột Ghi chú."], [],
+    ["Tháng", "STT", "KPI cá nhân", "Nhóm công việc", "Liên kết KPI/NV Phòng", "Mã KH tháng", "Trọng số", "Tiêu chí/Kế hoạch", "ĐVT", "KH", "Phương pháp đo", "Minh chứng", "Hạn hoàn thành", "Thực hiện (TH)", "Hoàn thành", "Điểm quy đổi", "Trạng thái", "Ghi chú"]];
+  for (const [index, item] of matches.entries()) {
     const last = item.history.at(-1);
-    rows.push([item.period, item.person, item.assignment, item.code, item.title, item.due,
-      statusNames[last.state], overdue(item) ? "Có" : "Không", dateTime.format(new Date(last.at)), last.note]);
+    const n = rows.length + 1;
+    rows.push([item.period, String(index + 1), item.title, "", "", item.code, "", "", "", "", "", "", item.due, "",
+      {formula:`IF(OR(J${n}="",N${n}="",J${n}=0),"",N${n}/J${n})`},
+      {formula:`IF(OR(O${n}="",G${n}=""),"",MIN(O${n},1)*G${n})`}, statusNames[last.state],
+      `Mã nhân sự: ${item.person}; Mã giao việc: ${item.assignment}; Quá hạn: ${overdue(item) ? "Có" : "Không"}; Cập nhật: ${dateTime.format(new Date(last.at))}${last.note ? "; " + last.note : ""}`]);
   }
   try {
     const workbook = window.createKpiWorkbook([
-      {name:"Nhiệm vụ đã lọc", rows, widths:[12,16,22,12,44,15,23,12,29,42]},
+      {name:"KPI Cá Nhân Theo Tháng", rows, template:true, widths:[12,6,35,18,16,14,12,28,10,10,16,24,16,15,14,14,20,45]},
       {name:"Lịch sử xử lý", rows:historyRows(matches), widths:[12,16,22,12,44,15,25,23,42]},
     ]);
     const suffix = $("track-period").value || dateOnly.format(new Date());
@@ -244,3 +247,4 @@ async function loadCriteria() {
   }
 }
 loadCriteria();
+
