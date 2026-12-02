@@ -24,15 +24,19 @@ window.createKpiWorkbook = (() => {
     return name;
   }
 
-  function worksheet({rows, widths}) {
-    const end = column(rows[0].length - 1) + rows.length;
+  function worksheet({rows, widths, template = false}) {
+    const end = column(Math.max(...rows.map(row => row.length)) - 1) + rows.length;
     const cols = widths.map((width, i) => `<col min="${i + 1}" max="${i + 1}" width="${width}" customWidth="1"/>`).join("");
-    const data = rows.map((row, i) => `<row r="${i + 1}">` + row.map((value, j) =>
-      `<c r="${column(j)}${i + 1}" t="inlineStr"><is><t xml:space="preserve">${escapeXml(value)}</t></is></c>`
-    ).join("") + "</row>").join("");
+    const data = rows.map((row, i) => `<row r="${i + 1}"${template ? ` ht="${i === 4 ? 48 : i > 4 ? 48 : 24}" customHeight="1"` : ""}>` + row.map((value, j) => {
+      const ref = `${column(j)}${i + 1}`;
+      const style = template ? (i === 1 ? 1 : i === 2 ? 2 : i === 4 ? 3 : i > 4 ? ([6,9,13].includes(j) ? 5 : [14,15].includes(j) ? 6 : 4) : 0) : (i === 0 ? 3 : 4);
+      if (value && typeof value === "object" && value.formula) return `<c r="${ref}" s="${style}"><f>${escapeXml(value.formula)}</f></c>`;
+      return `<c r="${ref}" s="${style}" t="inlineStr"><is><t xml:space="preserve">${escapeXml(value)}</t></is></c>`;
+    }).join("") + "</row>").join("");
     return xmlHeader + `<worksheet xmlns="${spreadsheetNs}"><dimension ref="A1:${end}"/>` +
-      '<sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews>' +
-      `<cols>${cols}</cols><sheetData>${data}</sheetData><autoFilter ref="A1:${end}"/></worksheet>`;
+      `<sheetViews><sheetView workbookViewId="0"><pane ySplit="${template ? 5 : 1}" topLeftCell="A${template ? 6 : 2}" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews>` +
+      `<cols>${cols}</cols><sheetData>${data}</sheetData><autoFilter ref="A${template ? 5 : 1}:${end}"/>` +
+      (template ? '<mergeCells count="2"><mergeCell ref="A2:R2"/><mergeCell ref="A3:R3"/></mergeCells>' : '') + '</worksheet>';
   }
 
   // Write uncompressed ZIP entries, which are valid Open XML package parts.
@@ -89,11 +93,13 @@ window.createKpiWorkbook = (() => {
     const type = "application/vnd.openxmlformats-officedocument.spreadsheetml";
     const overrides = sheetParts.map(path => `<Override PartName="/${path}" ContentType="${type}.worksheet+xml"/>`).join("");
     return zip({
-      "[Content_Types].xml":xmlHeader+`<Types xmlns="${packageNs}/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="${type}.sheet.main+xml"/>${overrides}</Types>`,
+      "[Content_Types].xml":xmlHeader+`<Types xmlns="${packageNs}/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="${type}.sheet.main+xml"/><Override PartName="/xl/styles.xml" ContentType="${type}.styles+xml"/>${overrides}</Types>`,
       "_rels/.rels":xmlHeader+`<Relationships xmlns="${packageNs}/relationships"><Relationship Id="rId1" Type="${relationshipNs}/officeDocument" Target="xl/workbook.xml"/></Relationships>`,
       "xl/workbook.xml":xmlHeader+`<workbook xmlns="${spreadsheetNs}" xmlns:r="${relationshipNs}"><bookViews><workbookView/></bookViews><sheets>${names}</sheets></workbook>`,
-      "xl/_rels/workbook.xml.rels":xmlHeader+`<Relationships xmlns="${packageNs}/relationships">${relations}</Relationships>`,
+      "xl/_rels/workbook.xml.rels":xmlHeader+`<Relationships xmlns="${packageNs}/relationships">${relations}<Relationship Id="rId${sheets.length + 1}" Type="${relationshipNs}/styles" Target="styles.xml"/></Relationships>`,
+      "xl/styles.xml":xmlHeader+`<styleSheet xmlns="${spreadsheetNs}"><fonts count="3"><font><sz val="10"/><name val="Arial"/></font><font><b/><sz val="14"/><name val="Arial"/><color rgb="FF17365D"/></font><font><b/><sz val="10"/><name val="Arial"/><color rgb="FFFFFFFF"/></font></fonts><fills count="5"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF1F4E78"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FFFFF2CC"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FFE2F0D9"/></patternFill></fill></fills><borders count="2"><border/><border><left style="thin"><color rgb="FFB0B0B0"/></left><right style="thin"><color rgb="FFB0B0B0"/></right><top style="thin"><color rgb="FFB0B0B0"/></top><bottom style="thin"><color rgb="FFB0B0B0"/></bottom></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="7"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyAlignment="1"><alignment horizontal="center" vertical="center"/></xf><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="2" fillId="2" borderId="1" xfId="0" applyAlignment="1"><alignment horizontal="center" vertical="center" wrapText="1"/></xf><xf numFmtId="0" fontId="0" fillId="0" borderId="1" xfId="0" applyAlignment="1"><alignment vertical="center" wrapText="1"/></xf><xf numFmtId="0" fontId="0" fillId="3" borderId="1" xfId="0" applyAlignment="1"><alignment vertical="center" wrapText="1"/></xf><xf numFmtId="10" fontId="0" fillId="4" borderId="1" xfId="0" applyAlignment="1"><alignment vertical="center" wrapText="1"/></xf></cellXfs></styleSheet>`,
       ...Object.fromEntries(sheetParts.map((path, i) => [path, worksheet(sheets[i])])),
     });
   };
 })();
+
