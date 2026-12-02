@@ -177,20 +177,61 @@ function csv(value) {
   return '"' + (/^\s*[=+@-]|^[\t\r\n]/.test(text) ? "'" : "") + text.replaceAll('"', '""') + '"';
 }
 
+function historyRows(items) {
+  const rows = [["Kỳ", "Mã nhân sự", "Mã giao việc", "Mã KPI", "Đầu việc", "Hạn nộp", "Thời điểm (Việt Nam)", "Trạng thái", "Mã hồ sơ hoặc ghi chú"]];
+  for (const item of items) {
+    for (const entry of item.history) rows.push([item.period, item.person, item.assignment, item.code, item.title,
+      item.due, dateTime.format(new Date(entry.at)), statusNames[entry.state], entry.note]);
+  }
+  return rows;
+}
+
+function download(blob, filename) {
+  const url = URL.createObjectURL(blob);
+  const link = node("a");
+  link.href = url;
+  link.download = filename;
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
 $("track-csv").onclick = () => {
   const items = read();
   if (!items) return;
-  const rows = [["Kỳ", "Mã nhân sự", "Mã giao việc", "Mã KPI", "Đầu việc", "Hạn nộp", "Thời điểm (Việt Nam)", "Trạng thái", "Mã hồ sơ hoặc ghi chú"]];
-  for (const item of filtered(items)) {
-    for (const entry of item.history) rows.push([item.period,item.person,item.assignment,item.code,item.title,item.due,
-      dateTime.format(new Date(entry.at)),statusNames[entry.state],entry.note]);
+  const rows = historyRows(filtered(items));
+  const content = "\uFEFF" + rows.map(row => row.map(csv).join(",")).join("\r\n");
+  download(new Blob([content], {type:"text/csv;charset=utf-8"}), "Theo_doi_xu_ly_KPI.csv");
+};
+
+$("track-excel").onclick = () => {
+  const items = read();
+  if (!items) {
+    message.textContent = "Không đọc được sổ theo dõi để xuất Excel.";
+    return;
   }
-  const url = URL.createObjectURL(new Blob(["\uFEFF"+rows.map(row=>row.map(csv).join(",")).join("\r\n")], {type:"text/csv;charset=utf-8"}));
-  const link = node("a");
-  link.href = url;
-  link.download = "Theo_doi_xu_ly_KPI.csv";
-  link.click();
-  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  const matches = filtered(items);
+  if (!matches.length) {
+    message.textContent = "Không có nhiệm vụ phù hợp với bộ lọc để xuất Excel.";
+    return;
+  }
+  const rows = [["Kỳ", "Mã nhân sự", "Mã giao việc", "Mã KPI", "Đầu việc", "Hạn nộp",
+    "Trạng thái hiện tại", "Quá hạn", "Cập nhật lần cuối (Việt Nam)", "Ghi chú gần nhất"]];
+  for (const item of matches) {
+    const last = item.history.at(-1);
+    rows.push([item.period, item.person, item.assignment, item.code, item.title, item.due,
+      statusNames[last.state], overdue(item) ? "Có" : "Không", dateTime.format(new Date(last.at)), last.note]);
+  }
+  try {
+    const workbook = window.createKpiWorkbook([
+      {name:"Nhiệm vụ đã lọc", rows, widths:[12,16,22,12,44,15,23,12,29,42]},
+      {name:"Lịch sử xử lý", rows:historyRows(matches), widths:[12,16,22,12,44,15,25,23,42]},
+    ]);
+    const suffix = $("track-period").value || dateOnly.format(new Date());
+    download(workbook, "Theo_doi_KPI_" + suffix + ".xlsx");
+    message.textContent = "Đã xuất " + matches.length + " nhiệm vụ theo bộ lọc hiện tại.";
+  } catch {
+    message.textContent = "Không tạo được tệp Excel. Hãy tải lại trang và thử lại.";
+  }
 };
 
 for (const id of ["track-state", "track-period", "track-search"]) $(id).addEventListener("input", () => render());
