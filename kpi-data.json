@@ -1,0 +1,394 @@
+[
+  {
+    "id": "HT-01",
+    "job": "Giao và theo dõi kế hoạch tháng",
+    "quality": "Kế hoạch có người phụ trách, đầu ra và hạn",
+    "target": "1 kế hoạch",
+    "proof": "Kế hoạch và nhật ký giao việc",
+    "role": "Hiệu trưởng"
+  },
+  {
+    "id": "HT-02",
+    "job": "Rà soát kết quả các bộ phận",
+    "quality": "Từng bộ phận có kết luận về kết quả và việc cần xử lý",
+    "target": "4 bộ phận",
+    "proof": "Báo cáo và biên bản rà soát",
+    "role": "Hiệu trưởng"
+  },
+  {
+    "id": "HT-03",
+    "job": "Chỉ đạo xử lý việc phát sinh",
+    "quality": "Việc được phân công, xác định hạn và có kết quả xử lý",
+    "target": "3 việc",
+    "proof": "Sổ xử lý và văn bản kết luận",
+    "role": "Hiệu trưởng"
+  },
+  {
+    "id": "HT-04",
+    "job": "Theo dõi khắc phục sau kiểm tra",
+    "quality": "Có đối chiếu yêu cầu và xác nhận việc khắc phục",
+    "target": "5 việc",
+    "proof": "Bảng theo dõi khắc phục",
+    "role": "Hiệu trưởng"
+  },
+  {
+    "id": "HT-05",
+    "job": "Điều hành họp và phối hợp đội ngũ",
+    "quality": "Có kết luận, phân công và theo dõi phối hợp",
+    "target": "2 buổi",
+    "proof": "Biên bản và bảng giao việc",
+    "role": "Hiệu trưởng"
+  },
+  {
+    "id": "CM-01",
+    "job": "Duyệt kế hoạch giáo dục lớp",
+    "quality": "Kế hoạch đúng biểu mẫu, có mục tiêu và hoạt động phù hợp độ tuổi",
+    "target": "20 kế hoạch",
+    "proof": "Danh sách lớp và nhật ký duyệt",
+    "role": "Hiệu phó phụ trách chuyên môn"
+  },
+  {
+    "id": "CM-02",
+    "job": "Dự giờ và phản hồi giáo viên",
+    "quality": "Mỗi lượt có phiếu nhận xét và nội dung cần theo dõi",
+    "target": "8 lượt dự giờ",
+    "proof": "Lịch dự giờ và phiếu phản hồi",
+    "role": "Hiệu phó phụ trách chuyên môn"
+  },
+  {
+    "id": "CM-03",
+    "job": "Theo dõi khắc phục sau dự giờ",
+    "quality": "Nội dung đến hạn có xác nhận kết quả khắc phục",
+    "target": "6 nội dung",
+    "proof": "Bảng theo dõi sau dự giờ",
+    "role": "Hiệu phó phụ trách chuyên môn"
+  },
+  {
+    "id": "CM-04",
+    "job": "Tổ chức sinh hoạt chuyên môn",
+    "quality": "Buổi họp có chủ đề, kết luận và phân công",
+    "target": "2 buổi",
+    "proof": "Biên bản và tài liệu",
+    "role": "Hiệu phó phụ trách chuyên môn"
+  },
+  {
+    "id": "CM-05",
+    "job": "Rà soát hồ sơ theo dõi sự phát triển của trẻ",
+    "quality": "Lớp được kiểm tra có nhận xét và hướng xử lý",
+    "target": "10 lớp",
+    "proof": "Phiếu rà soát theo lớp",
+    "role": "Hiệu phó phụ trách chuyên môn"
+  },
+  {
+    "id": "CM-06",
+    "job": "Nộp báo cáo chuyên môn tháng",
+    "quality": "Báo cáo đầy đủ, đối chiếu được số liệu",
+    "target": "1 báo cáo",
+    "proof": "Báo cáo và xác nhận tiếp nhận",
+    "role": "Hiệu phó phụ trách chuyên môn"
+  },
+  {
+    "id": "ND-01",
+    "job": "Duyệt thực đơn tuần",
+    "quality": "Thực đơn có đủ bữa và phương án thay thế theo quy trình trường",
+    "target": "4 thực đơn tuần",
+    "proof": "Thực đơn đã duyệt",
+    "role": "Hiệu phó phụ trách nuôi dưỡng"
+  },
+  {
+    "id": "ND-02",
+    "job": "Kiểm tra hồ sơ giao nhận thực phẩm",
+    "quality": "Ngày kiểm tra có đối chiếu số lượng, tình trạng và hồ sơ",
+    "target": "20 ngày",
+    "proof": "Sổ giao nhận và phiếu kiểm tra",
+    "role": "Hiệu phó phụ trách nuôi dưỡng"
+  },
+  {
+    "id": "ND-03",
+    "job": "Kiểm tra hồ sơ bếp ăn",
+    "quality": "Ngày kiểm tra đủ các mục theo danh mục kiểm tra của trường",
+    "target": "20 ngày",
+    "proof": "Phiếu kiểm tra và sổ theo dõi bếp",
+    "role": "Hiệu phó phụ trách nuôi dưỡng"
+  },
+  {
+    "id": "ND-04",
+    "job": "Đối chiếu số suất ăn theo lớp",
+    "quality": "Số suất đặt, thực nhận và điều chỉnh được đối chiếu",
+    "target": "20 ngày",
+    "proof": "Bảng suất ăn hằng ngày",
+    "role": "Hiệu phó phụ trách nuôi dưỡng"
+  },
+  {
+    "id": "ND-05",
+    "job": "Rà soát dữ liệu theo dõi sức khỏe",
+    "quality": "Lớp đến hạn có hồ sơ cập nhật và sai lệch được ghi nhận",
+    "target": "20 lớp",
+    "proof": "Bảng tổng hợp theo lớp đã phân quyền",
+    "role": "Hiệu phó phụ trách nuôi dưỡng"
+  },
+  {
+    "id": "ND-06",
+    "job": "Theo dõi khắc phục tồn tại",
+    "quality": "Vấn đề đến hạn có ghi nhận xử lý và người xác nhận",
+    "target": "4 việc",
+    "proof": "Biên bản, sổ theo dõi khắc phục",
+    "role": "Hiệu phó phụ trách nuôi dưỡng"
+  },
+  {
+    "id": "TO-01",
+    "job": "Rà soát kế hoạch giáo dục của tổ",
+    "quality": "Kế hoạch đã góp ý và cập nhật trước hạn",
+    "target": "6 kế hoạch",
+    "proof": "Kế hoạch lớp và nhật ký góp ý",
+    "role": "Tổ trưởng chuyên môn"
+  },
+  {
+    "id": "TO-02",
+    "job": "Điều hành sinh hoạt tổ",
+    "quality": "Buổi sinh hoạt có kết luận và phân công",
+    "target": "2 buổi",
+    "proof": "Biên bản tổ",
+    "role": "Tổ trưởng chuyên môn"
+  },
+  {
+    "id": "TO-03",
+    "job": "Hỗ trợ chuyên môn giáo viên",
+    "quality": "Mỗi lượt có nội dung hỗ trợ và việc cần theo dõi",
+    "target": "4 lượt hỗ trợ",
+    "proof": "Phiếu hỗ trợ hoặc biên bản",
+    "role": "Tổ trưởng chuyên môn"
+  },
+  {
+    "id": "TO-04",
+    "job": "Tổ chức hoạt động minh họa",
+    "quality": "Hoạt động có kế hoạch, thực hiện và rút kinh nghiệm",
+    "target": "1 hoạt động",
+    "proof": "Kế hoạch và biên bản rút kinh nghiệm",
+    "role": "Tổ trưởng chuyên môn"
+  },
+  {
+    "id": "TO-05",
+    "job": "Theo dõi việc sau sinh hoạt tổ",
+    "quality": "Việc đến hạn được xác nhận hoàn thành",
+    "target": "5 việc",
+    "proof": "Bảng giao việc của tổ",
+    "role": "Tổ trưởng chuyên môn"
+  },
+  {
+    "id": "TO-06",
+    "job": "Nộp báo cáo tháng của tổ",
+    "quality": "Báo cáo khớp số liệu và nêu việc cần xử lý",
+    "target": "1 báo cáo",
+    "proof": "Báo cáo tổ và xác nhận nộp",
+    "role": "Tổ trưởng chuyên môn"
+  },
+  {
+    "id": "KT-01",
+    "job": "Rà soát chứng từ thu chi",
+    "quality": "Bộ chứng từ đủ thành phần theo quy trình trường và đối chiếu được với nghiệp vụ",
+    "target": "50 bộ chứng từ",
+    "proof": "Sổ theo dõi chứng từ",
+    "role": "Kế toán"
+  },
+  {
+    "id": "KT-02",
+    "job": "Ghi sổ nghiệp vụ đến hạn",
+    "quality": "Nghiệp vụ ghi đúng hồ sơ, kỳ và thời hạn",
+    "target": "50 nghiệp vụ",
+    "proof": "Nhật ký ghi sổ",
+    "role": "Kế toán"
+  },
+  {
+    "id": "KT-03",
+    "job": "Đối chiếu tiền ăn với số suất thực tế",
+    "quality": "Ngày đối chiếu có ghi nhận chênh lệch và hướng xử lý nếu phát sinh",
+    "target": "20 ngày",
+    "proof": "Bảng suất ăn và bảng đối chiếu",
+    "role": "Kế toán"
+  },
+  {
+    "id": "KT-04",
+    "job": "Đối chiếu quỹ và tài khoản",
+    "quality": "Hoàn thành đối chiếu theo lịch, có giải trình khoản chênh",
+    "target": "2 lượt đối chiếu",
+    "proof": "Biên bản đối chiếu, sổ quỹ hoặc sao kê",
+    "role": "Kế toán"
+  },
+  {
+    "id": "KT-05",
+    "job": "Lập hồ sơ thanh toán đến hạn",
+    "quality": "Hồ sơ đủ thành phần và chuyển duyệt đúng hạn",
+    "target": "12 hồ sơ",
+    "proof": "Danh sách hồ sơ và xác nhận chuyển duyệt",
+    "role": "Kế toán"
+  },
+  {
+    "id": "KT-06",
+    "job": "Nộp báo cáo kế toán đến hạn",
+    "quality": "Báo cáo được kiểm tra số liệu và nộp đúng hạn",
+    "target": "1 báo cáo",
+    "proof": "Báo cáo và xác nhận tiếp nhận",
+    "role": "Kế toán"
+  },
+  {
+    "id": "GV-01",
+    "job": "Chuẩn bị kế hoạch giáo dục",
+    "quality": "Kế hoạch đủ mục theo yêu cầu và sẵn sàng trước ngày dạy",
+    "target": "4 kế hoạch",
+    "proof": "Kế hoạch giáo dục",
+    "role": "Giáo viên mầm non"
+  },
+  {
+    "id": "GV-02",
+    "job": "Tổ chức hoạt động theo kế hoạch",
+    "quality": "Hoạt động có ghi nhận thực hiện và điều chỉnh nếu phát sinh",
+    "target": "20 hoạt động",
+    "proof": "Nhật ký lớp",
+    "role": "Giáo viên mầm non"
+  },
+  {
+    "id": "GV-03",
+    "job": "Theo dõi sự phát triển của trẻ",
+    "quality": "Hồ sơ đến hạn có nhận xét và hướng hỗ trợ",
+    "target": "25 hồ sơ",
+    "proof": "Bảng tổng hợp lớp",
+    "role": "Giáo viên mầm non"
+  },
+  {
+    "id": "GV-04",
+    "job": "Bàn giao trẻ theo quy trình",
+    "quality": "Ca trực có ghi nhận bàn giao theo quy trình trường",
+    "target": "20 ca",
+    "proof": "Sổ giao nhận",
+    "role": "Giáo viên mầm non"
+  },
+  {
+    "id": "GV-05",
+    "job": "Phối hợp với gia đình",
+    "quality": "Trường hợp đến hạn có nội dung trao đổi và bước theo dõi",
+    "target": "4 trường hợp",
+    "proof": "Nhật ký nội bộ",
+    "role": "Giáo viên mầm non"
+  },
+  {
+    "id": "BT-01",
+    "job": "Tiếp nhận thực phẩm",
+    "quality": "Ca giao nhận có đối chiếu và ghi nhận sai lệch",
+    "target": "20 ca",
+    "proof": "Sổ giao nhận",
+    "role": "Nhân viên cấp dưỡng"
+  },
+  {
+    "id": "BT-02",
+    "job": "Chuẩn bị và bàn giao suất ăn",
+    "quality": "Ca bàn giao đối chiếu số suất và các yêu cầu ăn riêng được giao",
+    "target": "20 ca",
+    "proof": "Phiếu giao suất",
+    "role": "Nhân viên cấp dưỡng"
+  },
+  {
+    "id": "BT-03",
+    "job": "Hoàn tất hồ sơ theo ca",
+    "quality": "Ca có đủ các ghi nhận theo danh mục bếp của trường",
+    "target": "20 ca",
+    "proof": "Sổ bếp",
+    "role": "Nhân viên cấp dưỡng"
+  },
+  {
+    "id": "BT-04",
+    "job": "Vệ sinh khu vực được phân công",
+    "quality": "Ca hoàn tất checklist và ghi nhận tồn tại",
+    "target": "20 ca",
+    "proof": "Checklist vệ sinh",
+    "role": "Nhân viên cấp dưỡng"
+  },
+  {
+    "id": "YT-01",
+    "job": "Cập nhật hồ sơ theo dõi sức khỏe",
+    "quality": "Hồ sơ đến hạn cập nhật đủ các trường được phân công",
+    "target": "30 hồ sơ",
+    "proof": "Bảng tổng hợp hạn chế truy cập",
+    "role": "Nhân viên y tế"
+  },
+  {
+    "id": "YT-02",
+    "job": "Theo dõi trường hợp cần hỗ trợ",
+    "quality": "Trường hợp được ghi nhận và thông báo theo quy trình",
+    "target": "5 trường hợp",
+    "proof": "Nhật ký theo dõi nội bộ",
+    "role": "Nhân viên y tế"
+  },
+  {
+    "id": "YT-03",
+    "job": "Kiểm tra tủ và vật tư y tế",
+    "quality": "Lượt kiểm tra đủ danh mục và ghi nhận vật tư cần bổ sung",
+    "target": "4 lượt kiểm tra",
+    "proof": "Phiếu kiểm tra",
+    "role": "Nhân viên y tế"
+  },
+  {
+    "id": "YT-04",
+    "job": "Nộp báo cáo sức khỏe theo kỳ",
+    "quality": "Báo cáo tổng hợp khớp số liệu các lớp",
+    "target": "1 báo cáo",
+    "proof": "Báo cáo tổng hợp",
+    "role": "Nhân viên y tế"
+  },
+  {
+    "id": "VP-01",
+    "job": "Tiếp nhận và luân chuyển hồ sơ",
+    "quality": "Hồ sơ được ghi nhận và chuyển đúng người, đúng hạn",
+    "target": "30 hồ sơ",
+    "proof": "Sổ tiếp nhận",
+    "role": "Nhân viên văn phòng"
+  },
+  {
+    "id": "VP-02",
+    "job": "Cập nhật hồ sơ được giao",
+    "quality": "Hồ sơ đủ thành phần theo danh mục gắn với phân công",
+    "target": "20 hồ sơ",
+    "proof": "Danh mục hồ sơ",
+    "role": "Nhân viên văn phòng"
+  },
+  {
+    "id": "VP-03",
+    "job": "Tổng hợp báo cáo hành chính",
+    "quality": "Báo cáo đầy đủ và khớp số liệu nguồn",
+    "target": "4 báo cáo",
+    "proof": "Báo cáo đã nộp",
+    "role": "Nhân viên văn phòng"
+  },
+  {
+    "id": "VP-04",
+    "job": "Theo dõi việc cần phản hồi",
+    "quality": "Việc đến hạn có cập nhật trạng thái hoặc chuyển xử lý",
+    "target": "10 việc",
+    "proof": "Sổ theo dõi",
+    "role": "Nhân viên văn phòng"
+  },
+  {
+    "id": "HTKT-01",
+    "job": "Cập nhật kế hoạch hỗ trợ cá nhân",
+    "quality": "Kế hoạch nêu mục tiêu, hoạt động và chỉ báo theo dõi",
+    "target": "3 kế hoạch",
+    "proof": "Kế hoạch được duyệt theo phân quyền",
+    "role": "Hỗ trợ giáo dục người khuyết tật"
+  },
+  {
+    "id": "HTKT-02",
+    "job": "Thực hiện hoạt động hỗ trợ",
+    "quality": "Có ghi nhận hoạt động và kết quả quan sát theo mục tiêu",
+    "target": "12 hoạt động",
+    "proof": "Nhật ký hỗ trợ",
+    "role": "Hỗ trợ giáo dục người khuyết tật"
+  },
+  {
+    "id": "HTKT-03",
+    "job": "Phối hợp rà soát kết quả hỗ trợ",
+    "quality": "Có biên bản trao đổi và nội dung điều chỉnh",
+    "target": "3 lượt rà soát",
+    "proof": "Biên bản hoặc báo cáo tổng hợp",
+    "role": "Hỗ trợ giáo dục người khuyết tật"
+  }
+]

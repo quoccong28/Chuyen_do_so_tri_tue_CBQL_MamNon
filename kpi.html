@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KPI vị trí việc làm | Mầm non số</title>
+<link rel="stylesheet" href="style.css">
+<script src="kpi.js" defer></script>
+<style>
+.kpi-toolbar{display:flex;gap:.75rem;flex-wrap:wrap;align-items:end;margin:1rem 0}
+.kpi-toolbar label,#kpi-form label{display:grid;gap:.25rem}
+.kpi-toolbar input,.kpi-toolbar select,#kpi-form input,#kpi-form textarea{font:inherit;padding:.5rem;border:1px solid #687c78;border-radius:.35rem}
+.kpi-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
+#kpi-admin,#kpi-form{margin:1rem 0}
+#kpi-form{display:grid;gap:.65rem;max-width:44rem}
+#kpi-form[hidden]{display:none}
+.kpi-list dl{margin:.6rem 0}.kpi-list dt{font-weight:700}.kpi-list dd{margin:0 0 .5rem}
+</style>
+</head>
+<body>
+<main class="wrap">
+<section class="section">
+<p><a href="index.html#kpi-vi-tri-viec-lam">Quay về Mầm non số</a></p>
+<h1>KPI theo vị trí việc làm</h1>
+<p>Danh mục tham khảo dành cho trường mầm non. Nhà trường xác nhận chỉ tiêu và điều kiện nghiệm thu trước khi giao nhiệm vụ.</p>
+<p><a class="button reset" href="kpi-phieu.html">Phiếu giao nhiệm vụ và đánh giá tháng</a></p>
+<details id="kpi-admin" class="card">
+<summary>Soạn danh mục để quản trị viên công bố</summary>
+<p>Thêm, sửa hoặc xóa trong bản nháp đang mở. Khi hoàn tất, tải tệp JSON và mở trình sửa GitHub. Thay nội dung tệp trên GitHub bằng bản nháp rồi chọn <strong>Commit changes</strong>. GitHub xác thực tài khoản và kiểm tra quyền ghi trước khi công bố.</p>
+<div class="kpi-toolbar">
+<button id="kpi-new" class="button reset" type="button" disabled>Thêm tiêu chí</button>
+<button id="kpi-download" class="button reset" type="button" disabled>Tải bản nháp JSON</button>
+<a class="button reset" href="https://github.com/quoccong28/Chuyen_do_so_tri_tue_CBQL_MamNon/edit/main/kpi-data.json" target="_blank" rel="noopener noreferrer">Mở trình sửa GitHub</a>
+</div>
+<p id="kpi-draft-status" role="status"></p>
+<form id="kpi-form" hidden>
+<label>Mã KPI<input name="id" required maxlength="32" pattern="[A-Za-z0-9][A-Za-z0-9_.\-]*"></label>
+<label>Vị trí hoặc nhóm phân công<input name="role" required maxlength="150"></label>
+<label>Đầu việc<input name="job" required maxlength="250"></label>
+<label>Điều kiện nghiệm thu<textarea name="quality" required maxlength="1200"></textarea></label>
+<label>Chỉ tiêu mẫu<input name="target" required maxlength="250"></label>
+<label>Minh chứng<textarea name="proof" required maxlength="1200"></textarea></label>
+<div><button class="button primary" type="submit">Lưu vào bản nháp</button> <button id="kpi-cancel" class="button reset" type="button">Hủy</button></div>
+</form>
+</details>
+<div class="kpi-toolbar">
+<label>Vị trí việc làm<select id="kpi-role"><option value="">Tất cả</option></select></label>
+<label>Tìm theo mã hoặc đầu việc<input id="kpi-search" type="search"></label>
+</div>
+<p id="kpi-status" role="status">Đang tải danh mục…</p>
+<div id="kpi-list" class="kpi-list"></div>
+<noscript>Hãy bật JavaScript để tra cứu danh mục.</noscript>
+</section>
+</main>
+</body>
+</html>
