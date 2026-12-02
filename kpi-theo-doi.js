@@ -172,11 +172,6 @@ form.onsubmit = event => {
   }
 };
 
-function csv(value) {
-  const text = String(value);
-  return '"' + (/^\s*[=+@-]|^[\t\r\n]/.test(text) ? "'" : "") + text.replaceAll('"', '""') + '"';
-}
-
 function historyRows(items) {
   const rows = [["Kỳ", "Mã nhân sự", "Mã giao việc", "Mã KPI", "Đầu việc", "Hạn nộp", "Thời điểm (Việt Nam)", "Trạng thái", "Mã hồ sơ hoặc ghi chú"]];
   for (const item of items) {
@@ -194,14 +189,6 @@ function download(blob, filename) {
   link.click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
-
-$("track-csv").onclick = () => {
-  const items = read();
-  if (!items) return;
-  const rows = historyRows(filtered(items));
-  const content = "\uFEFF" + rows.map(row => row.map(csv).join(",")).join("\r\n");
-  download(new Blob([content], {type:"text/csv;charset=utf-8"}), "Theo_doi_xu_ly_KPI.csv");
-};
 
 $("track-excel").onclick = () => {
   const items = read();
